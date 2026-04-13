@@ -1,4 +1,14 @@
-## Hi there 👋
+# Hello!
+I'm Jake, and this is where I keep some of my more polished work and school projects!
+
+If you want to look at some of my other stuff, check out [my other page!](<https://github.com/szmonjbob>)
+
+## About Me
+I am a writer and game developer currently enrolled in RRC's "Game Development: Programming" program.
+
+I'm a generalist programmer, but my domains of interest as are in game system design and UI/UX. I really value being able to create interlocking mechanics and loops that inspire delight.
+
+I am a huge TTRPG fan, I play DnD every thursday at a board game cafe, and I DM sessions about once a month for some of my buddies. My favourite class is Ranger, and that's how you know I love to suffer (WOTC hates guys like me).
 
 <!--
 **jacobszmon/jacobszmon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
